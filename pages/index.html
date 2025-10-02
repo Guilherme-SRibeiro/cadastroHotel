@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="./../css/style.css">
+
+</head>
+<body>
+  <div id="header-container"></div> 
+  <div id="caixa-lista">
+
+        
+        <h1>Cadastrar</h1>
+        <label for="nome"> Nome: </label>
+        <input type="text" id="nome"> 
+        <br><br>
+        <label for="idade"> Idade: </label>
+        <input type="number" id="idade">
+        <br><br>
+        <label for="cargo"> Cargo: </label>
+        <input type="text" id="cargo">
+        <br><br>
+        <button id="btnEnviar"> Cadastrar </button>
+    </div>
+
+        <script type="module" src="./../js/funcionarios.js"></script>
+      
+      <footer>
+        <table>
+            <tr>
+                <th>Sobre Nós</th>
+                <th>Explore</th>
+                <th>Contatos</th>
+            </tr>
+            <tr>
+                <td>Quem somos</td>
+                <td>Quartos e tarifas</td>
+                <td>Telefone</td>
+            </tr>
+            <tr>
+                <td>Nossa história</td>
+                <td>Galeria</td>
+                <td>WhatsApp</td>
+            </tr>
+            <tr>
+                <td>Políticas de Hospedagem</td>
+                <td>Promoções</td>
+                <td>Email</td>
+        </table>
+        <img src="./../css/Captura de tela 2025-10-01 203945.png" alt="Redes Sociais">
+     </footer>
+    <script>
+        document.addEventListener("DOMContentLoaded", async function() {
+        const response = await fetch('../componentes/header.html');
+        const headerHTML = await response.text();
+        document.getElementById('header-container').innerHTML = headerHTML;
+    });
+    </script>
+</body>
